@@ -11,3 +11,11 @@ Batch2 drafts (unpublished, Earth teasers, 18:00 UTC): F 4Dec 4f105b94 rev dd956
 Weekly trigger trig_015oAYSNTKMdqaRTJdcs6yDe (Mon 09:35 IST)
 GitHub route: repo vinamra30/zorbo-media (public), videos/ -> raw URL -> vidiq_video_upload. Weekly trigger updated to use it.
 Batch3 Gravity drafts (unpublished): I 9Dec 0c837128 d147f473; J 10Dec 9d3f6bf6 c129e976; K 11Dec 40a26bc9 6e2e5bd0; L 12Dec c2c19f38 36119190; M 13Dec 23d11310 1c5fe852; N 14Dec ce973d48 04243fea
+
+## Data-driven Shorts rules (from 1 Dec analysis: 22 Nov–30 Nov)
+- 95% of views come from the Shorts feed; 94% of viewers are in the US. Publish 18:00 UTC.
+- Winners: "Where Would Earth Go If the Sun Disappeared?" (1,398 views, ~26x channel norm), "Would We Suffocate If the Sun Vanished?" (1,341 views, 7 subs). The band layout + hook title outperforms the old full-frame vidIQ compose layout (328 and 2 views).
+- "Would Earth Notice..." had 127% average view percentage (rewatches): loopable ending works.
+- Average view duration only ~17–20 s on 30–37 s Shorts -> make Shorts 20–28 s, open with the most surprising claim in the first sentence (under 2 s), cut the spoken "full video is on this channel" line, end on a line that loops back to the first, and put the CTA on screen instead (plan.json "cta_text": "FULL VIDEO: TAP THE LINK ABOVE", shown for the last ~2.5 s).
+- Use US units first (miles, °F) with metric second.
+- Angles that win: big-picture consequence questions ("Where would Earth go?", "Would we suffocate?"). Weak: slow-burn numbers ("How fast would Earth freeze?").

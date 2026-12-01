@@ -61,6 +61,9 @@ for f in range(int(total*FPS)):
     fr.paste(crop,((W-BW)//2,BY),mask)
     ImageDraw.Draw(fr).rounded_rectangle([(W-BW)//2-3,BY-3,(W+BW)//2+3,BY+BH+3],radius=38,outline=(255,140,40),width=5)
     c=next((c for c in caps if c[0]<=t<c[1]),None)
-    if c: caption(fr,c[2])
+    cta=plan.get('cta_text')
+    if cta and t>=total-plan.get('cta_secs',2.5):
+        caption(fr,cta)
+    elif c: caption(fr,c[2])
     p.stdin.write(fr.tobytes())
 p.stdin.close(); p.wait(); print(out, round(total,1), os.path.getsize(out))
