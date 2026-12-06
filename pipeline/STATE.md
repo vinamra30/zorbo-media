@@ -19,3 +19,6 @@ Batch3 Gravity drafts (unpublished): I 9Dec 0c837128 d147f473; J 10Dec 9d3f6bf6 
 - Average view duration only ~17–20 s on 30–37 s Shorts -> make Shorts 20–28 s, open with the most surprising claim in the first sentence (under 2 s), cut the spoken "full video is on this channel" line, end on a line that loops back to the first, and put the CTA on screen instead (plan.json "cta_text": "FULL VIDEO: TAP THE LINK ABOVE", shown for the last ~2.5 s).
 - Use US units first (miles, °F) with metric second.
 - Angles that win: big-picture consequence questions ("Where would Earth go?", "Would we suffocate?"). Weak: slow-burn numbers ("How fast would Earth freeze?").
+
+## Batch 15-21 Dec (drafted 6 Dec, awaiting publish)
+O moon dark 15 | P shield 16 | Q body 17 | R survive 18 | S moon falls 19 | T planets 20 | U where live 21 (18:00 UTC)
