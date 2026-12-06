@@ -20,5 +20,6 @@ Batch3 Gravity drafts (unpublished): I 9Dec 0c837128 d147f473; J 10Dec 9d3f6bf6 
 - Use US units first (miles, °F) with metric second.
 - Angles that win: big-picture consequence questions ("Where would Earth go?", "Would we suffocate?"). Weak: slow-burn numbers ("How fast would Earth freeze?").
 
-## Batch 15-21 Dec (drafted 6 Dec, awaiting publish)
+## Batch 15-21 Dec (SCHEDULED 6 Dec)
 O moon dark 15 | P shield 16 | Q body 17 | R survive 18 | S moon falls 19 | T planets 20 | U where live 21 (18:00 UTC)
+IDs: 15 D5xXMTqA7uQ | 16 jGO7pFDZeLo | 17 -tDs8V_-T-Y | 18 clundddq0oA | 19 77nyr82EdZE | 20 _61IBZoQFn0 | 21 lgnJzIdFnKo
