@@ -35,3 +35,4 @@ IDs: 15 D5xXMTqA7uQ | 16 jGO7pFDZeLo | 17 -tDs8V_-T-Y | 18 clundddq0oA | 19 77ny
 Long: "What If the Moon Started Falling Toward Earth? (Day 1 to the End)" Sun 20 Dec 16:00 UTC, post 94ff47c2 rev 65c642dd
 Shorts 18:00 UTC: 22 fd1f29ac d899b0cd | 23 90f5043d 81f63a4d | 24 9ca28858 a04fdff1 | 25 0aea8a0c 8c4b3400 | 26 a4e330b0 9e922ad2 | 27 b09420af d04494d7 | 28 f10f262a f4107731
 After the long video publishes: add its youtu.be link to each Moon Short description.
+Moon Short IDs (desc linked to 3PTnpdRuhNc): 22 yO6Z6y1qaRU | 23 05jB0oAmyfs | 24 v3Ym5Ia2diU | 25 jS7grUJnoYU | 26 4ul4KtqBk4Y | 27 _G7jbi54AKQ | 28 nP4uhueUyQs
