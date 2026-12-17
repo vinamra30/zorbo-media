@@ -23,3 +23,15 @@ Batch3 Gravity drafts (unpublished): I 9Dec 0c837128 d147f473; J 10Dec 9d3f6bf6 
 ## Batch 15-21 Dec (SCHEDULED 6 Dec)
 O moon dark 15 | P shield 16 | Q body 17 | R survive 18 | S moon falls 19 | T planets 20 | U where live 21 (18:00 UTC)
 IDs: 15 D5xXMTqA7uQ | 16 jGO7pFDZeLo | 17 -tDs8V_-T-Y | 18 clundddq0oA | 19 77nyr82EdZE | 20 _61IBZoQFn0 | 21 lgnJzIdFnKo
+
+## 17 Dec analysis (own channel 20 Nov-16 Dec + competitors)
+- Shorts feed = 3,406 of ~3,640 views (1-16 Dec). Shorts->long clicks only 8 views: on-screen "tap the link" CTA is not converting. Long videos: 25-82 views, avg view % 17-42%.
+- Own winners: survival/"you" stakes (Suffocate 1,344 + 7 subs; Where would Earth go 1,425; Oceans freeze 844 @ 91% AVP). Moon topic proven (June Moon Shorts 1.2K-1.9K; D5xX Moon dark 370 in 1 day). Gravity series weaker (~100-300, 45-58% AVP).
+- Competitors (outliers, last 3 months): Moon is the hottest topic: "What If the Moon Got Too Close?" 3.3M (20s), "What if moon gets break apart" 880K (2 days), "Moon Gets Too Close to Earth" 701K, "Sun Could Steal Earth's Moon" 711K. Survival framing: "How long would we survive without the Sun? 🥶" 2.1M. Titles are short questions + one emoji. 20-35 s.
+- Long-form winners use escalation formats ("1 Second -> 1 Month Later", "1% closer every day", "Couldn't Stop?!").
+- NEW RULES: title = short question + 1 emoji; survival/"you" angle where possible; end card = comment question (cta_text e.g. "WOULD YOU STAY OR RUN? COMMENT") instead of "tap the link"; 22-28 s; long-video cold open must state the payoff in line 1.
+
+## Batch Moon (drafted 17 Dec, awaiting publish)
+Long: "What If the Moon Started Falling Toward Earth? (Day 1 to the End)" Sun 20 Dec 16:00 UTC, post 94ff47c2 rev 65c642dd
+Shorts 18:00 UTC: 22 fd1f29ac d899b0cd | 23 90f5043d 81f63a4d | 24 9ca28858 a04fdff1 | 25 0aea8a0c 8c4b3400 | 26 a4e330b0 9e922ad2 | 27 b09420af d04494d7 | 28 f10f262a f4107731
+After the long video publishes: add its youtu.be link to each Moon Short description.
