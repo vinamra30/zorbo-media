@@ -31,7 +31,7 @@ IDs: 15 D5xXMTqA7uQ | 16 jGO7pFDZeLo | 17 -tDs8V_-T-Y | 18 clundddq0oA | 19 77ny
 - Long-form winners use escalation formats ("1 Second -> 1 Month Later", "1% closer every day", "Couldn't Stop?!").
 - NEW RULES: title = short question + 1 emoji; survival/"you" angle where possible; end card = comment question (cta_text e.g. "WOULD YOU STAY OR RUN? COMMENT") instead of "tap the link"; 22-28 s; long-video cold open must state the payoff in line 1.
 
-## Batch Moon (drafted 17 Dec, awaiting publish)
+## Batch Moon (PUBLISHED/scheduled 17 Dec) long = 3PTnpdRuhNc
 Long: "What If the Moon Started Falling Toward Earth? (Day 1 to the End)" Sun 20 Dec 16:00 UTC, post 94ff47c2 rev 65c642dd
 Shorts 18:00 UTC: 22 fd1f29ac d899b0cd | 23 90f5043d 81f63a4d | 24 9ca28858 a04fdff1 | 25 0aea8a0c 8c4b3400 | 26 a4e330b0 9e922ad2 | 27 b09420af d04494d7 | 28 f10f262a f4107731
 After the long video publishes: add its youtu.be link to each Moon Short description.
