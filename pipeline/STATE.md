@@ -36,3 +36,10 @@ Long: "What If the Moon Started Falling Toward Earth? (Day 1 to the End)" Sun 20
 Shorts 18:00 UTC: 22 fd1f29ac d899b0cd | 23 90f5043d 81f63a4d | 24 9ca28858 a04fdff1 | 25 0aea8a0c 8c4b3400 | 26 a4e330b0 9e922ad2 | 27 b09420af d04494d7 | 28 f10f262a f4107731
 After the long video publishes: add its youtu.be link to each Moon Short description.
 Moon Short IDs (desc linked to 3PTnpdRuhNc): 22 yO6Z6y1qaRU | 23 05jB0oAmyfs | 24 v3Ym5Ia2diU | 25 jS7grUJnoYU | 26 4ul4KtqBk4Y | 27 _G7jbi54AKQ | 28 nP4uhueUyQs
+
+## 25 Dec: NEW ENGINE (moving 3D animation replaces still-picture Shorts)
+- pipeline/engine/: eng.c (build: gcc -O3 -march=native -ffast-math -shared -fPIC eng.c -o eng.so -lm), prep.py (makes textures), lib/scenes/aud, long.py, longaud.py, shorts.py (sheet/render A-G), thumb.py, tts.py (kokoro full onnx, bm_george).
+- RULE: no more still-image band Shorts. Every Short = continuous motion, cut about every 2 s, strongest picture on frame 1, text above y=1450.
+- Test: silent (A,B,D,G) vs voiced (C,E,F). Compare average % viewed and views after 7 days, then make only the winner.
+- Batch "Spin": long Sun 27 Dec 16:00 UTC; Shorts 18:00 UTC A 29 Dec, B 30, C 31, D 1 Jan, E 2, F 3, G 4. After the long publishes, add its link to A, C, F.
+- Related videos set on all Shorts through 28 Dec (done 25 Dec).
