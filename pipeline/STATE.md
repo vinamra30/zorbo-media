@@ -43,3 +43,4 @@ Moon Short IDs (desc linked to 3PTnpdRuhNc): 22 yO6Z6y1qaRU | 23 05jB0oAmyfs | 2
 - Test: silent (A,B,D,G) vs voiced (C,E,F). Compare average % viewed and views after 7 days, then make only the winner.
 - Batch "Spin": long Sun 27 Dec 16:00 UTC; Shorts 18:00 UTC A 29 Dec, B 30, C 31, D 1 Jan, E 2, F 3, G 4. After the long publishes, add its link to A, C, F.
 - Related videos set on all Shorts through 28 Dec (done 25 Dec).
+Spin DRAFTS (unpublished until user says publish), post rev: long 2a8665ae-287b-4075-94ab-a099dae4dfb6 d83b568e | A b6087653-c8ce-4e3f-83c1-46384d43f04d ef6e5740 | B 79ab360f-3ab8-4e03-ae4a-97a1fb9abe94 be81de5d | C bbedd3bd-219f-4928-84bc-8bb48de2ccd6 af7b7f02 | D 0c33db0a-b5fc-4960-b7d8-5b181be055c6 215f2304 | E bb122dc8-5e66-4495-9f5f-71fb4e50e01a 93dcc414 | F 44e1fc3a-3827-4481-9947-77d432349478 38091e71 | G ff9b65d2-b604-4d86-b328-30512ddf748f d08f6462
